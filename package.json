@@ -1,0 +1,44 @@
+{
+  "name": "devup-cli",
+  "version": "1.0.0",
+  "description": "One command to set up any development environment. Auto-detects stack, installs deps, starts services.",
+  "type": "module",
+  "bin": {
+    "devup": "./dist/bin/devup.js"
+  },
+  "scripts": {
+    "build": "tsup",
+    "dev": "tsx bin/devup.ts",
+    "start": "node dist/bin/devup.js",
+    "test": "vitest",
+    "lint": "eslint src/",
+    "prepublishOnly": "npm run build"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "keywords": ["cli", "devtools", "developer-experience", "setup", "docker", "environment"],
+  "author": "codewprincee",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/codewprincee/devup-cli"
+  },
+  "dependencies": {
+    "commander": "^12.1.0",
+    "chalk": "^5.3.0",
+    "ora": "^8.1.0",
+    "execa": "^9.4.0",
+    "yaml": "^2.5.0",
+    "zod": "^3.23.0",
+    "cli-table3": "^0.6.5",
+    "figures": "^6.1.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.6.0",
+    "@types/node": "^22.0.0",
+    "vitest": "^2.1.0",
+    "tsup": "^8.3.0",
+    "tsx": "^4.19.0"
+  }
+}
